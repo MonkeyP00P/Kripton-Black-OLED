@@ -1,0 +1,81 @@
+/* Kripton Black OLED – GTK3 */
+
+@define-color bg_color        #000000;
+@define-color base_color      #0b0d0f;
+@define-color surface_color   #121417;
+@define-color border_color    #1e2124;
+
+@define-color fg_color        #e6e7e9;
+@define-color fg_dim_color    #9aa0a6;
+@define-color disabled_color  #5f6368;
+
+@define-color accent_color    #8fbfb9;
+@define-color accent_hover    #9fd1cb;
+@define-color accent_active   #7aaea8;
+
+@define-color selection_bg    #163332;
+@define-color selection_fg    #dff5f2;
+
+/* Base */
+window,
+.background {
+    background-color: @bg_color;
+    color: @fg_color;
+}
+
+/* Headerbars */
+headerbar {
+    background-color: @base_color;
+    border-bottom: 1px solid @border_color;
+    box-shadow: none;
+}
+
+headerbar button {
+    background: transparent;
+    border: none;
+    color: @fg_dim_color;
+}
+
+headerbar button:hover {
+    color: @fg_color;
+}
+
+/* Buttons */
+button {
+    background-color: @surface_color;
+    border: 1px solid @border_color;
+    color: @fg_color;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #181b1f;
+}
+
+button:active {
+    background-color: #1f2328;
+}
+
+/* Entries */
+entry {
+    background-color: @surface_color;
+    border: 1px solid @border_color;
+    color: @fg_color;
+}
+
+/* Selection */
+*:selected {
+    background-color: @selection_bg;
+    color: @selection_fg;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: @surface_color;
+}
+
+.sidebar row:selected {
+    background-color: @accent_color;
+    color: #000000;
+}
+

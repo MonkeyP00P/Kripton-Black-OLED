@@ -1,0 +1,13 @@
+
+style "kripton-black-oled" {
+    bg[NORMAL]       = "#000000"
+    bg[PRELIGHT]     = "#121417"
+    bg[ACTIVE]       = "#181b1f"
+    bg[SELECTED]     = "#163332"
+
+    fg[NORMAL]       = "#e6e7e9"
+    fg[SELECTED]     = "#dff5f2"
+    fg[INSENSITIVE]  = "#5f6368"
+}
+
+class "*" style "kripton-black-oled"

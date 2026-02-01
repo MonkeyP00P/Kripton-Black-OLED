@@ -1,0 +1,28 @@
+/* Kripton Black OLED – GTK4 */
+
+window {
+    background-color: #000000;
+    color: #e6e7e9;
+}
+
+headerbar {
+    background-color: #0b0d0f;
+    border-bottom: 1px solid #1e2124;
+}
+
+button {
+    background-color: #121417;
+    border: 1px solid #1e2124;
+    color: #e6e7e9;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #181b1f;
+}
+
+list row:selected {
+    background-color: #163332;
+    color: #dff5f2;
+}
+

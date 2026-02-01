@@ -1,0 +1,32 @@
+
+/* Kripton Black OLED – Cinnamon */
+
+stage {
+    background-color: #000000;
+}
+
+/* Panel */
+.panel {
+    background-color: #000000;
+    border-top: 1px solid #1e2124;
+}
+
+.panel-button {
+    color: #9aa0a6;
+}
+
+.panel-button:hover {
+    background-color: #121417;
+    color: #e6e7e9;
+}
+
+/* Menus */
+.popup-menu-boxpointer {
+    background-color: #0b0d0f;
+    border: 1px solid #1e2124;
+}
+
+.popup-menu-item:selected {
+    background-color: #163332;
+    color: #dff5f2;
+}
